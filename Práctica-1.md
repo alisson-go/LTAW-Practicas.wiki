@@ -1,4 +1,4 @@
-# Esta es la Práctica 1 de LTAW
+# Práctica 1 de LTAW
 ![](https://github.com/alisson-go/LTAW-Practicas/raw/main/P1/img/techo.jpg)
 
 ## Enunciado de la práctica
@@ -8,5 +8,15 @@ Si has incluido mejoras, indícalo explícitamente en la documentación
 
 ## Esta es la interfaz de mi página Web:
 ![](https://github.com/alisson-go/LTAW-Practicas/raw/main/P1/img/page.png)
+## Mi tienda de artículos de fiesta: "Glow Party"
+**Consta de:**
+* 3 tipos de productos
+> > * Salas
+> > * Equipos de música
+> > * Artículos de decoración
+
+Si das click a cada una de las imágenes de los tipos de productos te llevará a una sección nueva en la que se mostratará cada producto disponible.
+
+
 
 

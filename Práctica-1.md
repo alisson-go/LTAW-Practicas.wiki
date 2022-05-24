@@ -6,4 +6,7 @@ Crear una aplicación web que sea una tienda on-line. Deberás crear tanto el se
 
 Si has incluido mejoras, indícalo explícitamente en la documentación
 
+## Esta es la interfaz de mi página Web:
+![](https://github.com/alisson-go/LTAW-Practicas/raw/main/P1/img/page.png)
+
 

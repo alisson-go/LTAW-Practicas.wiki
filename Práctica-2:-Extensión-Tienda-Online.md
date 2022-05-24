@@ -11,3 +11,4 @@ La tienda deberá tener una base de datos implementada en el fichero tienda.json
 
 * Pedidos: Registro de los pedidos realizados. Cada pedido contiene la siguiente información: nombre de usuario, dirección de envío, numero de la tarjeta y una lista con los nombres de los productos comprados (Supondremos que la cantidad es siempre 1 para simplificar)
 ## Interfaz de mi tienda
+https://github.com/alisson-go/LTAW-Practicas/raw/main/P1/img/page.png

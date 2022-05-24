@@ -5,3 +5,5 @@
 ![](https://github.com/alisson-go/LTAW-Practicas/raw/main/wiki/giphy.gif)
 
 ***
+## Equipo usado para estas practicas
+

@@ -1,1 +1,4 @@
-![](https://github.com/alisson-go/LTAW-Practicas/raw/main/P1/img/page.png)
+# Hola este es mi repositorio de LTAW
+Hemos programado con herramientas como:
+* Javascript
+* Node.js

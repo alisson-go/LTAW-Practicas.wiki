@@ -18,6 +18,7 @@ Si has incluido mejoras, indícalo explícitamente en la documentación
 Si das click a cada una de las imágenes de los tipos de productos te llevará a una sección nueva en la que se mostratará cada producto disponible.
 
 ## Datos técnicos
+Para poder abrir la página, ha de abrirse en el localhost con puerto 7070
 
 
 

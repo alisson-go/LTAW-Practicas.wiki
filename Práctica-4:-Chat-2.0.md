@@ -1,6 +1,6 @@
 # Práctica 4
 ## Chat con Electron
-
+![](https://github.com/alisson-go/LTAW-Practicas/raw/main/wiki/chat2.0.png)
 ## Enunciado
 Convertir el servidor de Chat de la práctica 3 en una aplición Electron nativa. Debe tener una interfaz gráfica que muestre la siguiente información:
 
